@@ -1,0 +1,155 @@
+@media (max-width: 992px) {
+  .nav-menu,
+  .book-btn {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar {
+    padding: 16px 22px;
+  }
+
+  .logo {
+    font-size: 28px;
+  }
+}
+@media (max-width: 992px) {
+  .dish-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .dish-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .section-title h2 {
+    font-size: 36px;
+  }
+}
+@media (max-width: 992px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .why-card {
+    padding: 40px 30px;
+  }
+}
+/* ==========================================
+   MENU RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+  .menu-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==========================================
+   TESTIMONIALS RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+  .testimonial-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* ==========================================
+   STATS RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* Reservation */
+
+@media (max-width: 768px) {
+  .reservation-form {
+    grid-template-columns: 1fr;
+  }
+
+  .reserve-btn {
+    grid-column: auto;
+  }
+}
+/* ==========================================
+   FOOTER RESPONSIVE
+========================================== */
+
+@media (max-width: 992px) {
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer-grid {
+    grid-template-columns: 1fr;
+
+    text-align: center;
+  }
+
+  .footer-social {
+    justify-content: center;
+  }
+}
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+@media (max-width: 992px) {
+  .hamburger {
+    display: flex;
+    z-index: 1002;
+  }
+
+  .book-btn {
+    display: none;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+
+    background: #111827;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    gap: 35px;
+
+    transition: 0.4s ease;
+
+    z-index: 1001;
+  }
+
+  .nav-menu.active {
+    right: 0;
+  }
+
+  .nav-menu li {
+    list-style: none;
+  }
+
+  .nav-menu a {
+    font-size: 22px;
+    color: white;
+  }
+}
